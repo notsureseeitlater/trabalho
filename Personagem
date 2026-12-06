@@ -9,11 +9,7 @@ public abstract class Personagem {
     private int defesaBase;
     private boolean defendendo;
 
-    public Personagem(
-            String nome,
-            int vidaMax,
-            int ataqueBase,
-            int defesaBase) {
+    public Personagem(String nome, int vidaMax, int ataqueBase, int defesaBase) {
                 if (nome == null || nome.isBlank()) {
                     throw new IllegalArgumentException("O nome do personagem é obrigatorio.");
                 }
@@ -34,13 +30,7 @@ public abstract class Personagem {
                 this.defendendo = false;
             }
 
-    public Personagem(
-            String nome,
-            int vidaMax,
-            int vidaAtual,
-            int ataqueBase,
-            int defesaBase,
-            boolean defendendo) {
+    public Personagem(String nome, int vidaMax, int vidaAtual, int ataqueBase, int defesaBase, boolean defendendo) {
                 if (nome == null || nome.isBlank()) {
                     throw new IllegalArgumentException("O nome do personagem é obrigatorio.");
                 }
